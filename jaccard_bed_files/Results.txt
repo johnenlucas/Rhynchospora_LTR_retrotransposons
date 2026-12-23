@@ -1,0 +1,413 @@
+======================================================================
+   RELATÓRIO FINAL: ANÁLISE COMBINADA (ESPACIAL + TAMANHO)            
+======================================================================
+Gerado em: qui 23 jul 2026 12:12:15 -03
+----------------------------------------------------------------------
+
+=== ESPÉCIE: rugosa ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG         7664.00     1116.50
+2   LARD         9800.50     5309.75
+3   TRIM         1740.50      164.50
+
+P-valor global (Kruskal-Wallis):  0.0005921064 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+             GAG         LARD
+LARD 0.063533173           NA
+TRIM 0.004395604 0.0002189381
+----------------------------------------------------------------------
+
+=== ESPÉCIE: alba ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG          8767.0       595.0
+2   LARD          6477.5       114.5
+
+P-valor global (Kruskal-Wallis):  0.0004398056 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG
+LARD 0.0004832702
+----------------------------------------------------------------------
+
+=== ESPÉCIE: gaudichaudii ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0.00331911
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG         9801.00    11835.25
+2   LARD         6977.00     2670.00
+3   TRIM         1621.50      394.00
+
+P-valor global (Kruskal-Wallis):  2.129834e-24 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG         LARD
+LARD 3.410824e-05           NA
+TRIM 1.981661e-15 3.487346e-22
+----------------------------------------------------------------------
+
+=== ESPÉCIE: cephalotes ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0.00274733
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG         2531.00     3384.25
+2   LARD         6085.50     1643.50
+3   TRIM         2167.00        0.00
+
+P-valor global (Kruskal-Wallis):  1.891687e-09 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG      LARD
+LARD 1.823704e-09        NA
+TRIM 1.000000e+00 0.2713247
+----------------------------------------------------------------------
+
+=== ESPÉCIE: ridleyi ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG            2912        4342
+2   LARD            5760        3057
+
+P-valor global (Kruskal-Wallis):  0.0009682833 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG
+LARD 0.0009737519
+----------------------------------------------------------------------
+
+=== ESPÉCIE: watsonii ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG          7640.0     12054.5
+2   LARD          6794.0      5617.0
+3   TRIM          1817.0       373.5
+
+P-valor global (Kruskal-Wallis):  7.249655e-09 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG         LARD
+LARD 1.000000e+00           NA
+TRIM 1.881928e-05 7.450915e-11
+----------------------------------------------------------------------
+
+=== ESPÉCIE: radicans ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG          9473.0     13372.0
+2   LARD          6794.0      5617.0
+3   TRIM          1817.0       373.5
+
+P-valor global (Kruskal-Wallis):  5.672938e-12 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG         LARD
+LARD 3.130598e-04           NA
+TRIM 2.977600e-07 7.450915e-11
+----------------------------------------------------------------------
+
+=== ESPÉCIE: pubera ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG         5424.00     5569.75
+2   LARD         6777.00     4779.00
+3   TRIM         1298.00      581.25
+
+P-valor global (Kruskal-Wallis):  1.499424e-79 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG        LARD
+LARD 1.928689e-47          NA
+TRIM 1.608127e-31 5.05308e-37
+----------------------------------------------------------------------
+
+=== ESPÉCIE: breviuscula ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0.0101365
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG          7496.5      4648.5
+2   LARD          5603.0      3034.0
+3   TRIM          1756.0       358.0
+
+P-valor global (Kruskal-Wallis):  2.832416e-07 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG         LARD
+LARD 2.677416e-01           NA
+TRIM 6.651077e-07 1.910485e-06
+----------------------------------------------------------------------
+
+=== ESPÉCIE: nervosa ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0.00106433
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG         7912.00     6668.00
+2   LARD         6356.00     1876.75
+3   TRIM         1848.50      133.75
+
+P-valor global (Kruskal-Wallis):  1.175324e-10 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG         LARD
+LARD 9.698183e-02           NA
+TRIM 2.541653e-08 2.914457e-11
+----------------------------------------------------------------------
+
+=== ESPÉCIE: ciliata ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0.000900727
+  LARD vs GAG:  0.0107141
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG         5564.00     5936.00
+2   LARD         4940.00     4148.50
+3   TRIM          683.00      560.25
+
+P-valor global (Kruskal-Wallis):  0 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+               GAG LARD
+LARD  9.271701e-02   NA
+TRIM 9.236649e-192    0
+----------------------------------------------------------------------
+
+=== ESPÉCIE: colorata ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG          2153.5      3415.0
+2   LARD          9545.0      2962.0
+3   TRIM          1315.0         2.0
+
+P-valor global (Kruskal-Wallis):  2.034705e-16 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG       LARD
+LARD 2.557936e-15         NA
+TRIM 1.023679e-02 0.00914602
+----------------------------------------------------------------------
+
+=== ESPÉCIE: tenerrima ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG            2531        5361
+2   LARD            5523        6286
+3   TRIM            1440           0
+
+P-valor global (Kruskal-Wallis):  3.074755e-06 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG      LARD
+LARD 5.884231e-06        NA
+TRIM 2.620486e-01 0.1428571
+----------------------------------------------------------------------
+
+=== ESPÉCIE: filiformis ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG         8776.50    11097.25
+2   LARD         7037.00     1232.00
+3   TRIM         1961.50      184.25
+
+P-valor global (Kruskal-Wallis):  0.005704429 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+            GAG        LARD
+LARD 0.45199861          NA
+TRIM 0.01371112 0.007040916
+----------------------------------------------------------------------
+
+=== ESPÉCIE: austro ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0.00290566
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG          7456.0      8153.5
+2   LARD          6890.0      5544.0
+3   TRIM          1782.0       354.5
+
+P-valor global (Kruskal-Wallis):  2.311952e-77 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG         LARD
+LARD 1.000000e+00           NA
+TRIM 4.698544e-66 2.425953e-79
+----------------------------------------------------------------------
+
+=== ESPÉCIE: tenuis ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0.00158039
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG          7459.0     10020.5
+2   LARD          9626.5      2760.5
+3   TRIM          1869.5       492.0
+
+P-valor global (Kruskal-Wallis):  2.416974e-06 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG         LARD
+LARD 0.0074889027           NA
+TRIM 0.0003764303 7.649313e-05
+----------------------------------------------------------------------
+
+=== ESPÉCIE: riparia ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG         8064.50     6543.25
+2   LARD         5815.00     1816.00
+3   TRIM         1621.00      167.00
+
+P-valor global (Kruskal-Wallis):  5.714854e-10 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG         LARD
+LARD 1.135839e-02           NA
+TRIM 9.307542e-08 4.655231e-09
+----------------------------------------------------------------------
+
+=== ESPÉCIE: barbata ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0.0022238
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG        10549.00     3649.75
+2   LARD         6074.00     3106.00
+3   TRIM         1835.00      173.00
+
+P-valor global (Kruskal-Wallis):  3.263178e-91 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG         LARD
+LARD 2.839050e-67           NA
+TRIM 1.616441e-28 9.696593e-29
+----------------------------------------------------------------------
+
+=== ESPÉCIE: holoschoenoides ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG          2159.0      2969.5
+2   LARD          7579.0       322.5
+
+P-valor global (Kruskal-Wallis):  1.540774e-05 
+
+Comparações par a par (Wilcoxon p-values com correção Bonferroni):
+              GAG
+LARD 1.611544e-05
+----------------------------------------------------------------------
+
+=== ESPÉCIE: corymbosa ===
+[1/2] Calculando Jaccard espacial...
+  LARD vs TRIM: 0
+  LARD vs GAG:  0
+
+[2/2] Executando teste estatístico de tamanho...
+
+--- Estatísticas Descritivas (Mediana e IQR) ---
+  Classe Tamanho.Mediana Tamanho.IQR
+1    GAG         9114.00     1513.25
+2   LARD         6819.00     3497.75
+
+P-valor global (Kruskal-Wallis):  0.4829511 
+----------------------------------------------------------------------
